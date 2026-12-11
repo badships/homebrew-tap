@@ -17,6 +17,8 @@ cask "ohmymac" do
 
   app "OhMyMacCleaner.app"
 
+  uninstall quit: "com.badships.ohmymac.cleaner"
+
   zap trash: [
     "~/Library/Application Support/OhMyMacCleaner",
     "~/Library/Caches/com.badships.ohmymac.cleaner",
